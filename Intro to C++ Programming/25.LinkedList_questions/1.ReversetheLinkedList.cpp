@@ -37,10 +37,10 @@ return;
 
 Node* forward = curr -> next;
 reverse(head, forward, curr);
-curr -> next = prev
+curr -> next = prev;
 }
 
-Npde* reverseLinkedList (Node* head){
+Node* reverseLinkedList (Node* head){
 
 Node* curr = head;
 Node* prev = NULL;
